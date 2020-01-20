@@ -31,7 +31,7 @@ You will notice it will list existing users and repositories
 
 - GET - https://mgr.win-svn.dev:9664/api/repositories (list current repositories)
 - POST - https://mgr.win-svn.dev:9664/api/repositories/{name} (create repository called `name`)
-- PATCH - https://mgr.win-svn.dev:9664/api/user/{name} (change password for user `name`, password in request body)
+- PATCH - https://mgr.win-svn.dev:9664/api/user/{name} `PARTIAL` (change password for user `name`, password in request body)
 
 ## Security Note
 
