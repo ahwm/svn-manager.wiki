@@ -20,7 +20,7 @@ netsh http add sslcert ipport=0.0.0.0:9664 certhash=THUMBPRINT_WITHOUT_SPACES ap
 7. Update SvnManager.config with appropriate settings
 8. Start the SVN Manager Service:
 ```
-net start svnmanager
+net start svnmanagerservice
 ```
 
 Repositories can now be created at: https://mgr.win-svn.dev:9664/ (default URL) and users can be created at: https://mgr.win-svn.dev:9664/user/add (default URL)
